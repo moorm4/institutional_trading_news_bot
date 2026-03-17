@@ -1,0 +1,21 @@
+{
+  "date": "2026-03-17",
+  "articles": [],
+  "historical_context": {
+    "historical_sentiment_score": 0,
+    "historical_sentiment_trend": "stable"
+  },
+  "aggregate_analysis": {
+    "overall_market_sentiment": "balanced",
+    "overall_news_sentiment_score": 0,
+    "overall_relevance_score": 0,
+    "overall_impact_score": 0,
+    "average_confidence_score": 0,
+    "final_trading_news_score": 0,
+    "trading_bias": "neutral",
+    "macro_regime": "mixed_regime",
+    "dominant_narratives": [],
+    "asset_biases": [],
+    "event_clusters": []
+  }
+}
